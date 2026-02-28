@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Browse Manmohak Jewellery's full collection of handcrafted artificial silver jewellery — necklaces, earrings, bangles, rings, anklets and bracelets." />
+  <title>Collections | Manmohak Jewellery</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Raleway:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <!-- Page Loader -->
+  <div class="page-loader" aria-hidden="true">
+    <div class="loader-ornament"><i class="fas fa-crown"></i></div>
+    <div class="loader-brand">Manmohak Jewellery</div>
+    <div class="loader-bar"><div class="loader-bar-inner"></div></div>
+  </div>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-logo">
+        <span class="nav-logo-name">Manmohak</span>
+        <span class="nav-logo-tagline">Fine Jewellery</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="collections.html" class="active">Collections</a></li>
+        <li><a href="product.html">Products</a></li>
+        <li><a href="about.html">Our Story</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="#" class="nav-icon-btn" aria-label="Search"><i class="fas fa-search"></i></a>
+        <a href="#" class="nav-icon-btn" aria-label="Wishlist"><i class="far fa-heart"></i></a>
+        <a href="#" class="nav-icon-btn" aria-label="Cart">
+          <i class="fas fa-shopping-bag"></i>
+          <span class="cart-count">0</span>
+        </a>
+        <button class="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </nav>
+  <div class="mobile-overlay"></div>
+  <nav class="mobile-nav">
+    <a href="index.html">Home</a>
+    <a href="collections.html">Collections</a>
+    <a href="product.html">Products</a>
+    <a href="about.html">Our Story</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <header class="page-hero">
+    <div class="page-hero-bg" style="background-image:url('https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=1600&q=80');"></div>
+    <div class="page-hero-overlay"></div>
+    <div class="page-hero-content">
+      <div class="hero-badge" style="animation:fadeInDown 0.9s ease both;">Our Collections</div>
+      <h1 style="animation:fadeInUp 0.9s ease 0.2s both;">Shop All Jewellery</h1>
+      <nav class="breadcrumb" style="animation:fadeInUp 0.9s ease 0.4s both;" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <i class="fas fa-chevron-right"></i>
+        <span>Collections</span>
+      </nav>
+    </div>
+  </header>
+
+  <!-- FILTER BAR -->
+  <div class="filter-bar" role="navigation" aria-label="Product filters">
+    <div class="container filter-inner">
+      <span class="filter-label">Filter:</span>
+      <div class="filter-btns" role="group" aria-label="Category filter">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="necklaces">Necklaces</button>
+        <button class="filter-btn" data-filter="earrings">Earrings</button>
+        <button class="filter-btn" data-filter="bangles">Bangles</button>
+        <button class="filter-btn" data-filter="rings">Rings</button>
+        <button class="filter-btn" data-filter="anklets">Anklets</button>
+        <button class="filter-btn" data-filter="bracelets">Bracelets</button>
+      </div>
+      <div class="filter-divider"></div>
+      <span class="filter-label">Sort:</span>
+      <select class="sort-select" aria-label="Sort products">
+        <option value="popularity">Popularity</option>
+        <option value="price-low">Price: Low to High</option>
+        <option value="price-high">Price: High to Low</option>
+        <option value="newest">Newest First</option>
+      </select>
+    </div>
+  </div>
+
+  <!-- PRODUCTS GRID -->
+  <section class="section section-ivory">
+    <div class="container">
+
+      <div class="text-center reveal" style="margin-bottom:2.5rem;">
+        <span class="section-tag">Handcrafted with Love</span>
+        <h2 class="section-title">All Collections</h2>
+        <div class="ornate-divider"><i class="fas fa-crown"></i></div>
+        <p class="section-subtitle">Discover 12 exquisite pieces, each a testament to timeless craftsmanship.</p>
+      </div>
+
+      <div class="products-grid stagger-children">
+
+        <!-- 1 -->
+        <article class="product-card" data-category="necklaces">
+          <div class="img-wrapper">
+            <span class="product-badge">Best Seller</span>
+            <button class="wishlist-btn" aria-label="Wishlist"><i class="far fa-heart"></i></button>
+            <a href="product.html">
+              <img src="https://images.unsplash.com/photo-1599643477877-530eb83abc8e?w=400&q=80"
+                   alt="Silver Choker Necklace" loading="lazy" />
+            </a>
+            <div class="quick-view-overlay">
+              <a href="product.html" class="quick-view-btn">Quick View</a>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name"><a href="product.html">Silver Choker Necklace</a></h3>
+            <div class="product-pricing">
+              <span class="price-current">₹599</span>
+              <span class="price-mrp">₹999</span>
+              <span class="price-discount">40% OFF</span>
+            </div>
+            <button class="add-to-cart"><i class="fas fa-shopping-bag"></i> Add to Cart</button>
+          </div>
+        </article>
+
+        <!-- 2 -->
+        <article class="product-card" data-category="necklaces">
+          <div class="img-wrapper">
+            <span class="product-badge new-badge">New</span>
+            <button class="wishlist-btn" aria-label="Wishlist"><i class="far fa-heart"></i></button>
+            <a href="product.html">
+              <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=400&q=80"
+                   alt="Oxidized Pendant Necklace" loading="lazy" />
+            </a>
+            <div class="quick-view-overlay">
+              <a href="product.html" class="quick-view-btn">Quick View</a>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name"><a href="product.html">Oxidized Pendant Necklace</a></h3>
+            <div class="product-pricing">
+              <span class="price-current">₹449</span>
+              <span class="price-mrp">₹799</span>
+              <span class="price-discount">44% OFF</span>
+            </div>
+            <button class="add-to-cart"><i class="fas fa-shopping-bag"></i> Add to Cart</button>
+          </div>
+        </article>
+
+        <!-- 3 -->
+        <article class="product-card" data-category="necklaces">
+          <div class="img-wrapper">
+            <button class="wishlist-btn" aria-label="Wishlist"><i class="far fa-heart"></i></button>
+            <a href="product.html">
+              <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=400&q=80"
+                   alt="Layered Chain Necklace" loading="lazy" />
+            </a>
+            <div class="quick-view-overlay">
+              <a href="product.html" class="quick-view-btn">Quick View</a>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name"><a href="product.html">Layered Chain Necklace</a></h3>
+            <div class="product-pricing">
+              <span class="price-current">₹699</span>
+              <span class="price-mrp">₹1199</span>
+              <span class="price-discount">42% OFF</span>
+            </div>
+            <button class="add-to-cart"><i class="fas fa-shopping-bag"></i> Add to Cart</button>
+          </div>
+        </article>
+
+        <!-- 4 -->
+        <article class="product-card" data-category="earrings">
+          <div class="img-wrapper">
+            <span class="product-badge">Best Seller</span>
+            <button class="wishlist-btn" aria-label="Wishlist"><i class="far fa-heart"></i></button>
+            <a href="product.html">
+              <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=400&q=80"
+                   alt="Jhumka Earrings" loading="lazy" />
+            </a>
+            <div class="quick-view-overlay">
+              <a href="product.html" class="quick-view-btn">Quick View</a>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name"><a href="product.html">Jhumka Earrings</a></h3>
+            <div class="product-pricing">
+              <span class="price-current">₹349</span>
+              <span class="price-mrp">₹599</span>
+              <span class="price-discount">42% OFF</span>
+            </div>
+            <button class="add-to-cart"><i class="fas fa-shopping-bag"></i> Add to Cart</button>
+          </div>
+        </article>
+
+        <!-- 5 -->
+        <article class="product-card" data-category="earrings">
+          <div class="img-wrapper">
+            <span class="product-badge new-badge">New</span>
+            <button class="wishlist-btn" aria-label="Wishlist"><i class="far fa-heart"></i></button>
+            <a href="product.html">
+              <img src="https://images.unsplash.com/photo-1630019852942-f89202989a59?w=400&q=80"
+                   alt="Chandbali Earrings" loading="lazy" />
+            </a>
+            <div class="quick-view-overlay">
+              <a href="product.html" class="quick-view-btn">Quick View</a>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name"><a href="product.html">Chandbali Earrings</a></h3>
+            <div class="product-pricing">
+              <span class="price-current">₹499</span>
+              <span class="price-mrp">₹899</span>
+              <span class="price-discount">44% OFF</span>
+            </div>
+            <button class="add-to-cart"><i class="fas fa-shopping-bag"></i> Add to Cart</button>
+          </div>
+        </article>
+
+        <!-- 6 -->
+        <article class="product-card" data-category="earrings">
+          <div class="img-wrapper">
+            <button class="wishlist-btn" aria-label="Wishlist"><i class="far fa-heart"></i></button>
+            <a href="product.html">
+              <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=400&q=80"
+                   alt="Silver Stud Earrings" loading="lazy" />
+            </a>
+            <div class="quick-view-overlay">
+              <a href="product.html" class="quick-view-btn">Quick View</a>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name"><a href="product.html">Silver Stud Earrings</a></h3>
+            <div class="product-pricing">
+              <span class="price-current">₹199</span>
+              <span class="price-mrp">₹399</span>
+              <span class="price-discount">50% OFF</span>
+            </div>
+            <button class="add-to-cart"><i class="fas fa-shopping-bag"></i> Add to Cart</button>
+          </div>
+        </article>
+
+        <!-- 7 -->
+        <article class="product-card" data-category="bangles">
+          <div class="img-wrapper">
+            <span class="product-badge">Best Seller</span>
+            <button class="wishlist-btn" aria-label="Wishlist"><i class="far fa-heart"></i></button>
+            <a href="product.html">
+              <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=400&q=80"
+                   alt="Oxidized Silver Bangles" loading="lazy" />
+            </a>
+            <div class="quick-view-overlay">
+              <a href="product.html" class="quick-view-btn">Quick View</a>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name"><a href="product.html">Oxidized Silver Bangles (Set of 6)</a></h3>
+            <div class="product-pricing">
+              <span class="price-current">₹599</span>
+              <span class="price-mrp">₹999</span>
+              <span class="price-discount">40% OFF</span>
+            </div>
+            <button class="add-to-cart"><i class="fas fa-shopping-bag"></i> Add to Cart</button>
+          </div>
+        </article>
+
+        <!-- 8 -->
+        <article class="product-card" data-category="bracelets">
+          <div class="img-wrapper">
+            <span class="product-badge new-badge">New</span>
+            <button class="wishlist-btn" aria-label="Wishlist"><i class="far fa-heart"></i></button>
+            <a href="product.html">
+              <img src="https://images.unsplash.com/photo-1573408301185-9519f94816b5?w=400&q=80"
+                   alt="Cuff Bracelet" loading="lazy" />
+            </a>
+            <div class="quick-view-overlay">
+              <a href="product.html" class="quick-view-btn">Quick View</a>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name"><a href="product.html">Cuff Bracelet</a></h3>
+            <div class="product-pricing">
+              <span class="price-current">₹399</span>
+              <span class="price-mrp">₹699</span>
+              <span class="price-discount">43% OFF</span>
+            </div>
+            <button class="add-to-cart"><i class="fas fa-shopping-bag"></i> Add to Cart</button>
+          </div>
+        </article>
+
+        <!-- 9 -->
+        <article class="product-card" data-category="rings">
+          <div class="img-wrapper">
+            <span class="product-badge new-badge">New</span>
+            <button class="wishlist-btn" aria-label="Wishlist"><i class="far fa-heart"></i></button>
+            <a href="product.html">
+              <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=400&q=80"
+                   alt="Vintage Statement Ring" loading="lazy" />
+            </a>
+            <div class="quick-view-overlay">
+              <a href="product.html" class="quick-view-btn">Quick View</a>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name"><a href="product.html">Vintage Statement Ring</a></h3>
+            <div class="product-pricing">
+              <span class="price-current">₹299</span>
+              <span class="price-mrp">₹499</span>
+              <span class="price-discount">40% OFF</span>
+            </div>
+            <button class="add-to-cart"><i class="fas fa-shopping-bag"></i> Add to Cart</button>
+          </div>
+        </article>
+
+        <!-- 10 -->
+        <article class="product-card" data-category="rings">
+          <div class="img-wrapper">
+            <button class="wishlist-btn" aria-label="Wishlist"><i class="far fa-heart"></i></button>
+            <a href="product.html">
+              <img src="https://images.unsplash.com/photo-1602173574767-37ac01994b2a?w=400&q=80"
+                   alt="Adjustable Filigree Ring" loading="lazy" />
+            </a>
+            <div class="quick-view-overlay">
+              <a href="product.html" class="quick-view-btn">Quick View</a>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name"><a href="product.html">Adjustable Filigree Ring</a></h3>
+            <div class="product-pricing">
+              <span class="price-current">₹249</span>
+              <span class="price-mrp">₹399</span>
+              <span class="price-discount">38% OFF</span>
+            </div>
+            <button class="add-to-cart"><i class="fas fa-shopping-bag"></i> Add to Cart</button>
+          </div>
+        </article>
+
+        <!-- 11 -->
+        <article class="product-card" data-category="anklets">
+          <div class="img-wrapper">
+            <span class="product-badge">Best Seller</span>
+            <button class="wishlist-btn" aria-label="Wishlist"><i class="far fa-heart"></i></button>
+            <a href="product.html">
+              <img src="https://images.unsplash.com/photo-1573408301185-9519f94816b5?w=400&q=80"
+                   alt="Ghungroo Anklet" loading="lazy" />
+            </a>
+            <div class="quick-view-overlay">
+              <a href="product.html" class="quick-view-btn">Quick View</a>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name"><a href="product.html">Ghungroo Anklet</a></h3>
+            <div class="product-pricing">
+              <span class="price-current">₹349</span>
+              <span class="price-mrp">₹599</span>
+              <span class="price-discount">42% OFF</span>
+            </div>
+            <button class="add-to-cart"><i class="fas fa-shopping-bag"></i> Add to Cart</button>
+          </div>
+        </article>
+
+        <!-- 12 -->
+        <article class="product-card" data-category="anklets">
+          <div class="img-wrapper">
+            <button class="wishlist-btn" aria-label="Wishlist"><i class="far fa-heart"></i></button>
+            <a href="product.html">
+              <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=400&q=80"
+                   alt="Silver Charm Anklet" loading="lazy" />
+            </a>
+            <div class="quick-view-overlay">
+              <a href="product.html" class="quick-view-btn">Quick View</a>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name"><a href="product.html">Silver Charm Anklet</a></h3>
+            <div class="product-pricing">
+              <span class="price-current">₹299</span>
+              <span class="price-mrp">₹499</span>
+              <span class="price-discount">40% OFF</span>
+            </div>
+            <button class="add-to-cart"><i class="fas fa-shopping-bag"></i> Add to Cart</button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter-section">
+    <div class="container">
+      <div class="newsletter-inner reveal">
+        <span class="section-tag" style="color:var(--gold);text-align:center;display:block;">Stay Updated</span>
+        <h2>New Collections Every Week</h2>
+        <p>Be the first to know about new arrivals, exclusive deals and seasonal collections.</p>
+        <form class="newsletter-form" action="#" method="post" novalidate>
+          <input type="email" placeholder="Your email address" aria-label="Email address" required />
+          <button type="submit">Subscribe</button>
+        </form>
+        <p class="newsletter-note"><i class="fas fa-lock"></i> We respect your privacy.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="nav-logo-name">Manmohak Jewellery</span>
+          <p>Handcrafted artificial silver jewellery capturing India's rich heritage. Each piece blends tradition with contemporary elegance.</p>
+          <div class="footer-social">
+            <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-link" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+            <a href="#" class="social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="#" class="social-link" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Quick Links</h5>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="collections.html">Collections</a></li>
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Collections</h5>
+          <ul class="footer-links">
+            <li><a href="collections.html?filter=necklaces">Necklaces</a></li>
+            <li><a href="collections.html?filter=earrings">Earrings</a></li>
+            <li><a href="collections.html?filter=bangles">Bangles</a></li>
+            <li><a href="collections.html?filter=rings">Rings</a></li>
+            <li><a href="collections.html?filter=anklets">Anklets &amp; Bracelets</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Get in Touch</h5>
+          <div class="footer-contact-item"><i class="fas fa-phone-alt"></i><span>+91 98765 43210</span></div>
+          <div class="footer-contact-item"><i class="fas fa-envelope"></i><span>info@manmohakjewellery.com</span></div>
+          <div class="footer-contact-item"><i class="fas fa-clock"></i><span>Mon–Sat: 10 AM – 7 PM</span></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2024 Manmohak Jewellery. All rights reserved.</span>
+        <span><a href="#">Privacy Policy</a> &nbsp;·&nbsp; <a href="#">Terms</a></span>
+        <span>Made with <i class="fas fa-heart" style="color:var(--burgundy);"></i> in India</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/carousel.js"></script>
+</body>
+</html>
